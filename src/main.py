@@ -88,6 +88,10 @@ class ScrummyApplication(Adw.Application):
 
         about.set_developers(['Wartybix https://github.com/Wartybix/'])
 
+        about.set_artists(['gnoman https://gitlab.gnome.org/gnoman'])
+
+        about.set_comments("Hello world")
+
         about.set_copyright('© 2025 Wartybix')
 
         # Translators: Replace "translator-credits" with your name/username, and optionally an email or URL.
